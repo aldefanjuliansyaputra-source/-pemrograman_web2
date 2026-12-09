@@ -1,5 +1,8 @@
 <?php
 $file = fopen("test1.txt","r");
-echo fgets($file);
+while(! feof($file))
+    {
+        echo fgets($file)."<br />";
+    }
 fclose($file);
 ?>
